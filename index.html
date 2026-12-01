@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto École Raki Brahim — Permis Auto, Moto et Camion à Casablanca</title>
+  <meta id="meta-desc" name="description" content="Auto École Raki Brahim, Quartier Gauthier à Casablanca : permis Auto (B), Moto (A et A1) et Camion, cours de recyclage et conduite accompagnée. Note Google 4,9/5.">
+  <meta name="theme-color" content="#111111">
+
+  <!-- Polices : Sora (titres), Inter (texte), Cairo (arabe) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Active les animations de révélation uniquement si JavaScript fonctionne -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- =====================================================
+     SPRITE D'ICÔNES (style unique : trait 1.8px, arrondi)
+     ===================================================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16H3v-4l2-5a2 2 0 0 1 2-1.4h10A2 2 0 0 1 19 7l2 5v4h-2"/><path d="M3 12h18M9 16h6"/><circle cx="7" cy="16.5" r="2"/><circle cx="17" cy="16.5" r="2"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5l3.5 3.5V16h-8"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9 9h5l4.5 8M9 9 7.5 6H5M14 9l1-3h3"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M3 21v-5h5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21a7 7 0 0 1 14 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 15a5 5 0 0 1 5 5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2 20 3M16 7l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3 12h7M14 12h7M12 14v7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .7a4 4 0 0 1-1.7-1.7l.7-1-1-2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12"/><path d="m3 6 1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+<!-- =====================================================
+     A. NAVBAR
+     ===================================================== -->
+<header class="site-header" id="top">
+  <div class="container nav-bar">
+
+    <!-- Logo texte : pastille + deux lignes alignées -->
+    <a class="logo" href="#accueil" aria-label="Auto École Raki Brahim — Accueil" data-i18n-aria="logo.aria">
+      <!-- LOGO IMAGE: Replace with my own logo -->
+      <!-- (Chemin à modifier : images/logo-raki-ibrahim.png. Tant que le fichier n'existe pas, la pastille d'icône ci-dessous reste affichée.
+           Si votre logo contient déjà le nom, supprimez aussi le bloc <span class="logo-text"> ci-dessous.) -->
+      <img class="logo-img" src="logo_raqi_ibbrahim-removebg-preview.png" alt="Raki brahim Logo" onload="this.nextElementSibling.hidden=true;this.parentNode.classList.add('has-logo-img')" onerror="this.hidden=true">
+      <span class="logo-mark" aria-hidden="true">
+        <svg class="icon"><use href="#i-wheel"/></svg>
+      </span>
+      <span class="logo-text">
+        <span class="logo-sub">Auto École</span>
+        <span class="logo-name">Raki Ibrahim</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale" data-i18n-aria="nav.aria">
+      <ul class="nav-list">
+        <li><a href="#accueil" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="#a-propos" class="nav-link" data-i18n="nav.about">À propos</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="#formations" class="nav-link" data-i18n="nav.courses">Formations</a></li>
+        <li><a href="#pourquoi" class="nav-link" data-i18n="nav.why">Pourquoi nous</a></li>
+        <li><a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="#contact" data-i18n="nav.cta">Inscription</a>
+    </nav>
+
+    <!-- Sélecteur de langue FR / AR : affiche la langue vers laquelle on bascule -->
+    <button class="lang-switch" id="lang-switch" type="button" aria-label="Passer en arabe" lang="ar">عربية</button>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- =====================================================
+     B. HERO
+     ===================================================== -->
+<section class="hero" id="accueil">
+  <span class="hero-orb o1 parallax" data-speed="0.12" aria-hidden="true"></span>
+  <span class="hero-orb o2" aria-hidden="true"></span>
+  <span class="hero-orb o3" aria-hidden="true"></span>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow eyebrow-light" data-i18n="hero.eyebrow">Casablanca · Quartier Gauthier</p>
+      <h1 data-i18n="hero.h1">Apprenez à conduire <span class="accent">en toute confiance.</span></h1>
+      <p class="hero-lead" data-i18n="hero.lead">Une formation professionnelle à la conduite à Casablanca, auto, moto et camion, avec des moniteurs patients, pédagogues et à l’écoute.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#contact" data-i18n="hero.cta1">Inscrivez-vous maintenant</a>
+        <a class="btn btn-ghost btn-lg" href="#formations" data-i18n="hero.cta2">Découvrir nos formations</a>
+        <a class="btn btn-loc btn-lg" href="#localisation" data-scroll-gap="8"><svg class="icon"><use href="#i-pin"/></svg> <span data-i18n="hero.cta3">Localisation</span></a>
+      </div>
+      <ul class="trust-list">
+        <li><svg class="icon"><use href="#i-shield"/></svg> <span data-i18n="hero.t1">Accompagnement professionnel</span></li>
+        <li><svg class="icon"><use href="#i-target"/></svg> <span data-i18n="hero.t2">Permis Auto, Moto et Camion</span></li>
+        <li><svg class="icon"><use href="#i-star"/></svg> <span data-i18n="hero.t3">Note Google 4,9/5</span></li>
+      </ul>
+    </div>
+
+    <!-- Visuel : illustration vectorielle originale (emplacement prévu pour votre image) -->
+    <div class="hero-visual">
+      <svg viewBox="0 0 600 520" class="hero-svg" aria-hidden="true" focusable="false">
+        <rect width="600" height="520" rx="28" fill="#232323"/>
+        <circle cx="440" cy="150" r="78" fill="#F5C400"/>
+        <circle cx="440" cy="150" r="104" fill="none" stroke="#F5C400" stroke-opacity=".25" stroke-width="2"/>
+        <!-- Silhouette de ville -->
+        <g fill="#171717">
+          <rect x="20" y="250" width="54" height="120"/><rect x="82" y="214" width="46" height="156"/>
+          <rect x="136" y="262" width="60" height="108"/><rect x="204" y="226" width="40" height="144"/>
+          <rect x="252" y="270" width="70" height="100"/><rect x="330" y="236" width="48" height="134"/>
+          <rect x="386" y="272" width="62" height="98"/><rect x="456" y="220" width="44" height="150"/>
+          <rect x="508" y="258" width="72" height="112"/>
+        </g>
+        <!-- Route -->
+        <path d="M0 370h600v122a28 28 0 0 1-28 28H28A28 28 0 0 1 0 492z" fill="#0B0B0B"/>
+        <path d="M0 370h600" stroke="#3A3A3A" stroke-width="4"/>
+        <g stroke="#fff" stroke-opacity=".75" stroke-width="6" stroke-linecap="round" stroke-dasharray="46 34">
+          <path d="M-10 448h620"/>
+        </g>
+        <!-- Voiture -->
+        <g transform="translate(140 262)">
+          <rect x="108" y="-4" width="74" height="22" rx="6" fill="#fff"/>
+          <text x="145" y="11" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#111111" text-anchor="middle">AUTO-ÉCOLE</text>
+          <path d="M0 108V76q0-18 22-22l52-6 34-34q8-8 20-8h86q14 0 24 12l30 30 42 6q18 4 18 26v20z" fill="#F5C400"/>
+          <path d="M92 50l26-26q4-4 10-4h36v30z" fill="#EDEDED"/>
+          <path d="M184 20h34q6 0 10 5l24 25h-68z" fill="#EDEDED"/>
+          <rect x="178" y="20" width="6" height="30" fill="#D4A900"/>
+          <rect x="316" y="72" width="14" height="10" rx="3" fill="#FFFFFF"/>
+          <rect x="2" y="72" width="10" height="10" rx="3" fill="#D4A900"/>
+          <circle cx="84" cy="112" r="30" fill="#0B0B0B"/><circle cx="84" cy="112" r="13" fill="#D9D9D9"/>
+          <circle cx="262" cy="112" r="30" fill="#0B0B0B"/><circle cx="262" cy="112" r="13" fill="#D9D9D9"/>
+        </g>
+      </svg>
+
+      <!-- MAIN PHOTO: Replace with my own image -->
+      <!-- (Chemin à modifier : images/raqi-ibrahim-main.jpg. Tant que le fichier n'existe pas, l'illustration ci-dessus reste affichée.) -->
+      <img class="hero-photo" src="hero photo.png" alt="Auto École Raki Brahim" onerror="this.hidden=true">
+
+      <!-- Pastille flottante (note Google fournie) -->
+      <div class="float-card">
+        <span class="float-icon"><svg class="icon"><use href="#i-star"/></svg></span>
+        <span><strong data-i18n="hero.fc.t">Note Google 4,9/5</strong><small data-i18n="hero.fc.s">Plus de 200 avis</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bandeau de points forts (inspiré de la référence) -->
+<section class="highlights" aria-label="Points forts">
+  <div class="container highlight-grid">
+    <article class="hl-card reveal">
+      <span class="hl-icon"><svg class="icon"><use href="#i-user"/></svg></span>
+      <h2 data-i18n="hl.1t">Moniteurs pédagogues</h2>
+      <p data-i18n="hl.1d">Patience, écoute et explications claires.</p>
+    </article>
+    <article class="hl-card reveal" style="--d:80ms">
+      <span class="hl-icon"><svg class="icon"><use href="#i-car"/></svg></span>
+      <h2 data-i18n="hl.2t">Auto, moto et camion</h2>
+      <p data-i18n="hl.2d">Toutes les catégories dans une seule auto-école.</p>
+    </article>
+    <article class="hl-card reveal" style="--d:160ms">
+      <span class="hl-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+      <h2 data-i18n="hl.3t">Équipe professionnelle</h2>
+      <p data-i18n="hl.3d">Un accueil chaleureux et un travail sérieux.</p>
+    </article>
+    <article class="hl-card reveal" style="--d:240ms">
+      <span class="hl-icon"><svg class="icon"><use href="#i-star"/></svg></span>
+      <h2 data-i18n="hl.4t">Note Google 4,9/5</h2>
+      <p data-i18n="hl.4d">Plus de 200 avis d’élèves.</p>
+    </article>
+  </div>
+</section>
+
+<!-- =====================================================
+     C. À PROPOS
+     ===================================================== -->
+<section class="section" id="a-propos">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <div class="about-panel">
+        <svg viewBox="0 0 400 320" class="about-svg" aria-hidden="true" focusable="false">
+          <rect width="400" height="320" fill="#F3F3F3"/>
+          <circle cx="300" cy="80" r="44" fill="#F5C400" opacity=".9"/>
+          <path d="M-20 300 130 140h140l150 160z" fill="#111111"/>
+          <path d="M200 300V140" stroke="#fff" stroke-width="6" stroke-dasharray="22 18" opacity=".8"/>
+          <circle cx="200" cy="120" r="46" fill="none" stroke="#111111" stroke-width="10"/>
+          <circle cx="200" cy="120" r="9" fill="#111111"/>
+          <path d="M154 120h37M209 120h37M200 129v37" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+        </svg>
+        <!-- ABOUT PHOTO: Replace with my own image -->
+        <!-- (Chemin à modifier : images/raqi-ibrahim-about.jpg. Format conseillé : 5/4 (ex. 1000 x 800 px).
+             Tant que le fichier n'existe pas, l'illustration ci-dessus reste affichée.) -->
+        <img class="about-photo" src="photo de salle.jpeg" alt="Auto École Raki Brahim — À propos" loading="lazy" onerror="this.hidden=true">
+      </div>
+      <div class="about-badge">
+        <strong>4,9/5</strong>
+        <span data-i18n="about.badge">Note Google · 200+ avis</span>
+      </div>
+    </div>
+
+    <div class="about-copy reveal" style="--d:100ms">
+      <p class="eyebrow" data-i18n="about.eyebrow">À propos</p>
+      <h2 data-i18n="about.h2">Une auto-école à l’écoute, pour apprendre en confiance</h2>
+      <p data-i18n="about.p1"><strong>Auto École Raki Brahim</strong> vous accueille au Quartier Gauthier, à Casablanca, pour vous former au permis auto (B), au permis moto (A et A1) et au permis camion.</p>
+      <p data-i18n="about.p2">Notre équipe mise sur la pédagogie, la patience et l’écoute : chaque élève est accompagné et préparé avec soin à l’examen, dans des locaux propres et agréables.</p>
+      <ul class="check-list">
+        <li><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="about.c1">Moniteurs pédagogues, patients et à l’écoute</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="about.c2">Auto, moto et camion dans une seule auto-école</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="about.c3">Préparation soignée à l’examen</span></li>
+      </ul>
+      <a class="btn btn-primary" href="#contact" data-i18n="about.cta">Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     D. SERVICES
+     ===================================================== -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow" data-i18n="svc.eyebrow">Nos services</p>
+      <h2 data-i18n="svc.h2">Tout ce qu’il faut pour réussir votre apprentissage</h2>
+      <p data-i18n="svc.p">Du permis auto aux permis moto et camion, une offre claire pour apprendre à conduire.</p>
+    </header>
+
+    <div class="card-grid service-grid">
+      <article class="service-card reveal">
+        <span class="service-icon"><svg class="icon"><use href="#i-car"/></svg></span>
+        <h3 data-i18n="svc.1t">Permis B — Voiture</h3>
+        <p data-i18n="svc.1d">Formation à la conduite automobile pour obtenir votre permis voiture.</p>
+      </article>
+      <article class="service-card reveal" style="--d:70ms">
+        <span class="service-icon"><svg class="icon"><use href="#i-bike"/></svg></span>
+        <h3 data-i18n="svc.2t">Permis A — Moto</h3>
+        <p data-i18n="svc.2d">Formation au permis de conduire moto.</p>
+      </article>
+      <article class="service-card reveal" style="--d:140ms">
+        <span class="service-icon"><svg class="icon"><use href="#i-bike"/></svg></span>
+        <h3 data-i18n="svc.3t">Permis A1 — Moto</h3>
+        <p data-i18n="svc.3d">Formation moto sur TVS Raider 125.</p>
+      </article>
+      <article class="service-card reveal" style="--d:210ms">
+        <span class="service-icon"><svg class="icon"><use href="#i-truck"/></svg></span>
+        <h3 data-i18n="svc.6t">Permis Camion — Poids lourd</h3>
+        <p data-i18n="svc.6d">Formation à la conduite de camions avec un accompagnement professionnel.</p>
+      </article>
+      <article class="service-card reveal">
+        <span class="service-icon"><svg class="icon"><use href="#i-refresh"/></svg></span>
+        <h3 data-i18n="svc.4t">Cours de recyclage</h3>
+        <p data-i18n="svc.4d">Remettez à niveau vos connaissances et votre pratique de la conduite.</p>
+      </article>
+      <article class="service-card reveal" style="--d:70ms">
+        <span class="service-icon"><svg class="icon"><use href="#i-users"/></svg></span>
+        <h3 data-i18n="svc.5t">Conduite accompagnée</h3>
+        <p data-i18n="svc.5d">Un apprentissage progressif, avec un accompagnement à vos côtés.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     E. FORMATIONS
+     ===================================================== -->
+<section class="section" id="formations">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow" data-i18n="crs.eyebrow">Nos formations</p>
+      <h2 data-i18n="crs.h2">Développez vos compétences de conduite</h2>
+    </header>
+
+    <p class="licence-notice reveal"><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="crs.all">Formation disponible pour toutes les catégories de permis.</span></p>
+
+    <div class="lic-grid">
+      <article class="lic-card reveal">
+        <span class="lic-badge">01</span>
+        <div class="lic-icon"><svg class="icon"><use href="#i-bike"/></svg></div>
+        <h3 data-i18n="lic.moto.t">Permis Moto</h3>
+        <p data-i18n="lic.moto.d">Des cours de conduite moto encadrés par un moniteur patient : maîtrise de la machine, équilibre et sécurité sur la route.</p>
+      </article>
+      <article class="lic-card reveal">
+        <span class="lic-badge">02</span>
+        <div class="lic-icon"><svg class="icon"><use href="#i-car"/></svg></div>
+        <h3 data-i18n="lic.auto.t">Permis Auto</h3>
+        <p data-i18n="lic.auto.d">Des leçons de conduite en voiture, à bord d’une Ford Fiesta, pour apprendre sereinement et gagner en confiance.</p>
+      </article>
+      <article class="lic-card reveal">
+        <span class="lic-badge">03</span>
+        <div class="lic-icon"><svg class="icon"><use href="#i-truck"/></svg></div>
+        <h3 data-i18n="lic.truck.t">Permis Camion</h3>
+        <p data-i18n="lic.truck.d">Une formation à la conduite de poids lourds avec un accompagnement professionnel adapté à ce type de véhicule.</p>
+      </article>
+    </div>
+
+    <article class="course reveal">
+      <div class="course-main">
+        <span class="course-tag" data-i18n="crs.tag">Auto · Moto · Camion</span>
+        <h3 data-i18n="crs.h3">Permis auto, moto et camion, avec un accompagnement adapté</h3>
+        <p data-i18n="crs.p">Auto École Raki Brahim vous prépare aux permis auto (B), moto (A et A1) et camion avec une équipe professionnelle, accueillante et à l’écoute.</p>
+        <p class="course-note" data-i18n="crs.note">Pour connaître les tarifs en vigueur, les modalités et les disponibilités, contactez-nous directement.</p>
+        <a class="btn btn-primary btn-lg" href="https://wa.me/212615409406" data-wa data-wa-text="Bonjour, je souhaite avoir des informations sur vos formations (permis auto, moto, camion)." data-wa-text-ar="مرحباً، أرغب في الحصول على معلومات حول تكويناتكم (رخص السيارة والدراجة النارية والشاحنة)." target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-whatsapp"/></svg> <span data-i18n="crs.cta">Demander des informations</span>
+        </a>
+      </div>
+      <div class="course-detail">
+        <div class="course-col">
+          <h4><svg class="icon"><use href="#i-car"/></svg> <span data-i18n="crs.c1h">Permis B — Voiture</span></h4>
+          <ul>
+            <li data-i18n="crs.c1i1">Formation à la conduite automobile</li>
+            <li data-i18n="crs.c1i2">Accompagnement par un moniteur pédagogue</li>
+          </ul>
+          <!-- Composant de prix : voir PRICING dans js/script.js -->
+          <div class="price" data-price="B" data-i18n="price.neutral">Tarifs sur demande : contactez-nous</div>
+        </div>
+        <div class="course-col">
+          <h4><svg class="icon"><use href="#i-bike"/></svg> <span data-i18n="crs.c2h">Permis A et A1 — Moto</span></h4>
+          <ul>
+            <li data-i18n="crs.c2i1">Permis A : permis de conduire moto</li>
+            <li data-i18n="crs.c2i2">Permis A1 : formation sur TVS Raider 125</li>
+          </ul>
+          <div class="price" data-price="A" data-i18n="price.neutral">Tarifs sur demande : contactez-nous</div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- =====================================================
+     FORD FIESTA : voiture d'apprentissage
+     ===================================================== -->
+<section class="section section-alt" id="ford-fiesta">
+  <div class="container fiesta-grid">
+    <div class="fiesta-copy">
+      <p class="eyebrow reveal" data-i18n="fie.eyebrow">Notre voiture d’apprentissage</p>
+      <h2 class="reveal" data-i18n="fie.h2">Apprenez au volant d’une <span class="accent-dark">Ford Fiesta</span></h2>
+      <p class="reveal" data-i18n="fie.p1">Nos leçons de conduite se déroulent à bord d’une Ford Fiesta : une voiture reconnue pour sa bonne qualité, son confort et sa facilité de prise en main.</p>
+      <p class="reveal" data-i18n="fie.p2">Maniable, agréable et rassurante, elle est idéale pour apprendre dans de bonnes conditions et vivre une expérience d’apprentissage plaisante, du premier cours jusqu’à l’examen.</p>
+      <ul class="fiesta-points reveal">
+        <li><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="fie.l1">Bonne qualité</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="fie.l2">Confort pour l’élève</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg> <span data-i18n="fie.l3">Adaptée aux leçons de conduite</span></li>
+      </ul>
+    </div>
+    <figure class="fiesta-media reveal">
+      <div class="fiesta-frame">
+        <!-- Illustration d'attente : visible tant que votre photo n'est pas ajoutée -->
+        <div class="fiesta-ph" aria-hidden="true">
+          <svg class="icon"><use href="#i-car"/></svg>
+          <span>Ford Fiesta</span>
+        </div>
+        <!-- FORD FIESTA IMAGE: Replace with my own car photo -->
+        <img src="ford fiesta.jfif" alt="Ford Fiesta - Auto École Raki Brahim" loading="lazy" onerror="this.hidden=true">
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- =====================================================
+     F. POURQUOI NOUS CHOISIR
+     ===================================================== -->
+<section class="section section-dark" id="pourquoi">
+  <div class="container">
+    <header class="section-head section-head-light reveal">
+      <p class="eyebrow eyebrow-light" data-i18n="why.eyebrow">Pourquoi nous choisir</p>
+      <h2 data-i18n="why.h2">Pourquoi choisir Auto École Raki Brahim ?</h2>
+      <p data-i18n="why.p">Six raisons de nous faire confiance pour votre permis.</p>
+    </header>
+
+    <div class="card-grid">
+      <article class="why-card reveal">
+        <span class="why-icon"><svg class="icon"><use href="#i-user"/></svg></span>
+        <h3 data-i18n="why.1t">Moniteurs pédagogues et patients</h3>
+        <p data-i18n="why.1d">Des explications claires et une écoute attentive à chaque leçon.</p>
+      </article>
+      <article class="why-card reveal" style="--d:70ms">
+        <span class="why-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+        <h3 data-i18n="why.2t">Équipe accueillante et professionnelle</h3>
+        <p data-i18n="why.2d">Un accueil chaleureux et une organisation sérieuse.</p>
+      </article>
+      <article class="why-card reveal" style="--d:140ms">
+        <span class="why-icon"><svg class="icon"><use href="#i-target"/></svg></span>
+        <h3 data-i18n="why.3t">Préparation soignée à l’examen</h3>
+        <p data-i18n="why.3d">Les moniteurs reprennent chaque détail pour vous préparer au mieux.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-icon"><svg class="icon"><use href="#i-car"/></svg></span>
+        <h3 data-i18n="why.4t">Permis auto, moto et camion</h3>
+        <p data-i18n="why.4d">Toutes les catégories réunies dans une seule auto-école.</p>
+      </article>
+      <article class="why-card reveal" style="--d:70ms">
+        <span class="why-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+        <h3 data-i18n="why.5t">Des prix jugés raisonnables</h3>
+        <p data-i18n="why.5d">C’est ce que soulignent plusieurs de nos élèves dans leurs avis.</p>
+      </article>
+      <article class="why-card reveal" style="--d:140ms">
+        <span class="why-icon"><svg class="icon"><use href="#i-star"/></svg></span>
+        <h3 data-i18n="why.6t">Note Google 4,9/5</h3>
+        <p data-i18n="why.6d">Plus de 200 avis publiés par nos élèves.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     AVIS CLIENTS (slider)
+     ===================================================== -->
+<section class="section section-alt" id="avis">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow" data-i18n="rv.eyebrow">Avis clients</p>
+      <h2 data-i18n="rv.h2">Ce que disent nos élèves</h2>
+      <p data-i18n="rv.p">Note Google : 4,9/5 · plus de 200 avis. Voici une sélection d’avis positifs d’élèves.</p>
+    </header>
+
+    <div class="rv-slider reveal">
+      <div class="rv-track" tabindex="0" role="region" aria-label="Avis des élèves" data-i18n-aria="rv.region">
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv1.text"><p>Excellente expérience avec l’auto école Raki Ibrahim ! Je recommande vivement pour la qualité de l’apprentissage, la disponibilité et surtout la sympathie du moniteur.</p><p>Le moniteur est très pédagogue, patient et à l’écoute. Il prend le temps d’expliquer clairement et met rapidement en confiance, ce qui rend l’apprentissage beaucoup plus agréable.</p><p>Les locaux sont également très propres et agréables, et l’organisation est au rendez-vous.</p><p>Merci à toute l’équipe :)</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">M</span><span><strong>Mahmoud Mouhjir</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv2.text"><p>Je recommande cette auto-école les yeux fermés. L'équipe est accueillante, très professionnelle et toujours à l'écoute. La formation est de qualité et les conseils sont précieux pour progresser rapidement et en toute confiance.</p><p>Un immense remerciement en particulier à mon moniteur, Raki Said, pour sa patience, sa pédagogie et sa bienveillance tout au long de mon apprentissage. Grâce à son calme et à sa rigueur, j'ai pu appréhender la route avec beaucoup de sérénité et obtenir mon permis !</p><p>Si vous cherchez une auto-école d'excellence, n'hésitez pas une seconde !</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">M</span><span><strong>Mehdi</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv3.text"><p>Excellente auto-école ! Je recommande vivement pour le sérieux, le professionnalisme et la qualité de l’accompagnement. J’ai obtenu mon code et mon permis moto du premier coup grâce à une bonne préparation et de bons conseils (merci Zohir). Un grand merci à toute l’équipe pour son soutien et son encadrement !</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">A</span><span><strong>A. T</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv4.text"><p>Prix raisonnable.</p><p>Très bonne expérience avec l’auto-école Raki, et surtout avec Said pour la moto 🏍️. Un moniteur patient, sympa et très professionnel. Il explique bien et met vraiment en confiance. Merci Said pour l’accompagnement, je recommande vivement !</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">I</span><span><strong>Imane Khelloufi</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv5.text"><p>Excellente auto-école ! Toute l’équipe est professionnelle, accueillante et à l’écoute. Un immense merci et une mention toute particulière à Saïd, moniteur exceptionnel, patient, pédagogue et toujours encourageant. Des conseils et une façon d’enseigner irréprochable. Il prend vraiment le temps d’expliquer et de corriger chaque détail pour nous préparer au mieux à l’examen. Je recommande cette auto-école à 100 %.</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">C</span><span><strong>Celya Bayben</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv6.text"><p>Superbe auto-école toute l’équipe est très professionnel et à l’écoute. Une mention particulière à Saïd qui est un moniteur exceptionnel, à l’écoute et qui corrige tout les détails pour être préparé au mieux à l’examen. Je recommande cette auto école à 100% pour toutes personnes souhaitant apprendre à conduire dans les meilleures conditions !</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">J</span><span><strong>Jean Ilyes El Bouadili</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv7.text"><p>Prix raisonnable.</p><p>Très bonne auto-école ! J’ai passé une très belle expérience, du début jusqu’à la fin. L’équipe est accueillante, professionnelle. Les moniteurs sont agréables et patients, ils prennent le temps d’expliquer les choses.</p><p>Merci infiniment.</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">F</span><span><strong>Fatima Mih</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+        <article class="rv-card">
+          <div class="rv-top"><div class="rv-stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div><span class="rv-score">5/5</span></div>
+          <div class="rv-text" data-i18n="rv8.text"><p>Excellente auto-école ! Said est très professionnel, patient et à l’écoute. Il s’adapte aux besoins de chaque élève et sait parfaitement gérer le stress pour nous mettre en confiance. Les explications sont claires, l’ambiance est rassurante et les progrès sont rapides. Je recommande vivement à toutes les personnes qui souhaitent apprendre à conduire dans les meilleures conditions.</p></div>
+          <footer class="rv-by"><span class="rv-avatar" aria-hidden="true">M</span><span><strong>Mouna Sairi</strong><small data-i18n="rv.source">Avis Google</small></span></footer>
+        </article>
+
+      </div>
+
+      <div class="rv-controls">
+        <button class="rv-btn" type="button" id="rv-prev" aria-label="Défiler vers la gauche" data-i18n-aria="rv.prev"><svg class="icon icon-flip"><use href="#i-arrow"/></svg></button>
+        <button class="rv-btn" type="button" id="rv-next" aria-label="Défiler vers la droite" data-i18n-aria="rv.next"><svg class="icon"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     G. COMMENT ÇA MARCHE
+     ===================================================== -->
+<section class="section" id="etapes">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow" data-i18n="steps.eyebrow">Comment ça marche</p>
+      <h2 data-i18n="steps.h2">Démarrer, c’est simple</h2>
+    </header>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num">1</span>
+        <span class="step-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+        <h3 data-i18n="steps.1t">Contactez Auto École Raki Brahim</h3>
+        <p data-i18n="steps.1d">Appelez-nous, écrivez-nous sur WhatsApp ou utilisez le formulaire.</p>
+      </li>
+      <li class="step reveal" style="--d:100ms">
+        <span class="step-num">2</span>
+        <span class="step-icon"><svg class="icon"><use href="#i-list"/></svg></span>
+        <h3 data-i18n="steps.2t">Choisissez votre formation</h3>
+        <p data-i18n="steps.2d">Permis auto, moto ou camion, cours de recyclage ou conduite accompagnée.</p>
+      </li>
+      <li class="step reveal" style="--d:200ms">
+        <span class="step-num">3</span>
+        <span class="step-icon"><svg class="icon"><use href="#i-flag"/></svg></span>
+        <h3 data-i18n="steps.3t">Commencez avec un vrai accompagnement</h3>
+        <p data-i18n="steps.3d">Démarrez votre apprentissage guidé par un moniteur professionnel.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- =====================================================
+     H. FAQ
+     ===================================================== -->
+<section class="section section-alt" id="faq">
+  <div class="container faq-grid">
+    <header class="faq-intro reveal">
+      <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+      <h2 data-i18n="faq.h2">Vos questions, nos réponses</h2>
+      <p data-i18n="faq.p">Une autre question ? Écrivez-nous, nous vous répondrons avec plaisir.</p>
+      <a class="btn btn-outline" href="https://wa.me/212615409406" data-wa target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-whatsapp"/></svg> <span data-i18n="faq.cta">Poser une question</span>
+      </a>
+    </header>
+
+    <div class="accordion reveal" style="--d:80ms">
+      <div class="acc-item">
+        <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1"><span data-i18n="faq.q1">Comment s’inscrire à Auto École Raki Brahim ?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1"><div><p data-i18n="faq.a1">Contactez-nous par téléphone ou WhatsApp au <span data-phone-text>06 15 40 94 06</span>, par e-mail à <span data-email-text>autoibrahim23@gmail.com</span>, ou remplissez le formulaire de la section Contact : il ouvre une conversation WhatsApp avec vos informations. Nous vous guiderons ensuite pour finaliser votre inscription.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2"><span data-i18n="faq.q2">Quelles formations sont disponibles ?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2"><div><p data-i18n="faq.a2">Nous proposons le permis B (voiture), le permis A (moto), le permis A1 (formation moto sur TVS Raider 125), le permis camion, des cours de recyclage et la conduite accompagnée.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3"><span data-i18n="faq.q3">Proposez-vous des cours de recyclage et la conduite accompagnée ?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3"><div><p data-i18n="faq.a3">Oui, les cours de recyclage et la conduite accompagnée font partie de nos services. Contactez-nous pour en discuter selon vos besoins.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4"><span data-i18n="faq.q4">Peut-on passer le permis moto ?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4"><div><p data-i18n="faq.a4">Oui, nous proposons le permis A et le permis A1 (formation sur TVS Raider 125). Contactez-nous pour connaître les modalités.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5"><span data-i18n="faq.q5">Où se trouve votre auto-école ?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5"><div><p data-i18n="faq.a5"><span data-address-text>Quartier Gauthier, Rue Taha Hussein, 2ème étage, Appartement 4, Casablanca, Maroc</span>.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6"><span data-i18n="faq.q6">Comment vous contacter ?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6"><div><p data-i18n="faq.a6">Par téléphone ou WhatsApp au <span data-phone-text>06 15 40 94 06</span>, ou par e-mail à <span data-email-text>autoibrahim23@gmail.com</span>. Pour les tarifs, les horaires et toute autre précision, n’hésitez pas à nous contacter directement.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     I. CONTACT
+     ===================================================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+      <h2 data-i18n="contact.h2">Inscrivez-vous ou posez-nous vos questions</h2>
+    </header>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="info-card">
+          <h3>Auto École Raki Brahim <span class="ar" lang="ar" dir="rtl">مدرسة تعليم السياقة راقي ابراهيم</span></h3>
+          <ul class="info-list">
+            <li>
+              <span class="info-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <span><small data-i18n="contact.addr">Adresse</small><span data-address-text>Quartier Gauthier, Rue Taha Hussein, 2ème étage, Appartement 4, Casablanca, Maroc</span></span>
+            </li>
+            <li>
+              <span class="info-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <span><small data-i18n="contact.tel">Téléphone</small><a href="tel:+212615409406" data-tel><span data-phone-text>06 15 40 94 06</span></a></span>
+            </li>
+            <li>
+              <span class="info-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <span><small data-i18n="contact.mail">E-mail</small><a href="mailto:autoibrahim23@gmail.com" data-mail><span data-email-text>autoibrahim23@gmail.com</span></a></span>
+            </li>
+          </ul>
+          <a class="btn btn-whatsapp btn-block" href="https://wa.me/212615409406" data-wa target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-whatsapp"/></svg> <span data-i18n="contact.wa">Écrire sur WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- GOOGLE MAPS : carte intégrée, visible sans clic, centrée sur les coordonnées de la fiche Google Maps
+             (latitude 33.5888879, longitude -7.6284096). Pour la déplacer, modifiez ces deux valeurs dans src. -->
+        <div class="map-card" id="localisation">
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps?q=33.5888879,-7.6284096&amp;z=17&amp;output=embed" title="Google Maps — Auto École Raki Brahim" aria-label="Voir l’emplacement sur Google Maps" data-i18n-aria="contact.map.aria" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <div class="map-caption">
+            <svg class="icon"><use href="#i-pin"/></svg>
+            <address data-address-text>Quartier Gauthier, Rue Taha Hussein, 2ème étage, Appartement 4, Casablanca, Maroc</address>
+            <a class="map-link" href="https://maps.app.goo.gl/tigphM8bJyAvRasQA" data-maps target="_blank" rel="noopener" data-i18n="contact.map.t">Voir sur Google Maps</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="form-card reveal" id="registration-form" novalidate style="--d:100ms">
+        <h3 data-i18n="form.h3">Formulaire d’inscription</h3>
+        <p class="form-help" data-i18n="form.help">Ce formulaire ouvre WhatsApp avec votre message déjà rédigé. Aucune donnée n’est envoyée à un serveur.</p>
+
+        <div class="field">
+          <label for="f-name" data-i18n="form.name">Nom complet</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Votre nom et prénom" data-i18n-ph="form.name.ph" required>
+          <span class="field-error" data-error-for="f-name" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="f-phone" data-i18n="form.phone">Numéro de téléphone</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 XX XX XX XX" required>
+          <span class="field-error" data-error-for="f-phone" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="f-course" data-i18n="form.course">Formation souhaitée</label>
+          <select id="f-course" name="course" required>
+            <option value="" data-i18n="form.opt0">Choisissez une formation</option>
+            <option data-i18n="form.opt1">Permis B — Voiture</option>
+            <option data-i18n="form.opt2">Permis A — Moto</option>
+            <option data-i18n="form.opt3">Permis A1 — Moto (TVS Raider 125)</option>
+            <option data-i18n="form.optc">Permis Camion</option>
+            <option data-i18n="form.opt4">Cours de recyclage</option>
+            <option data-i18n="form.opt5">Conduite accompagnée</option>
+            <option data-i18n="form.opt6">Autre / je ne sais pas encore</option>
+          </select>
+          <span class="field-error" data-error-for="f-course" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="f-message" data-i18n="form.msg">Message <span class="optional">(facultatif)</span></label>
+          <textarea id="f-message" name="message" rows="4" placeholder="Une question ? Une précision ?" data-i18n-ph="form.msg.ph"></textarea>
+        </div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">
+          <svg class="icon icon-dir"><use href="#i-send"/></svg> <span data-i18n="form.send">Envoyer via WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================
+     J. FOOTER
+     ===================================================== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo-light" href="#accueil" aria-label="Auto École Raki Brahim — Accueil" data-i18n-aria="logo.aria">
+        <span class="logo-mark" aria-hidden="true"><svg class="icon"><use href="#i-wheel"/></svg></span>
+        <span class="logo-text"><span class="logo-sub">Auto École</span><span class="logo-name">Raki brahim</span></span>
+      </a>
+      <p data-i18n="foot.desc">Auto-école au Quartier Gauthier, Casablanca. Permis auto, moto et camion, cours de recyclage et conduite accompagnée.</p>
+      <p class="ar" lang="ar" dir="rtl">مدرسة تعليم السياقة راقي ابراهيم</p>
+    </div>
+
+    <nav class="footer-col" aria-label="Liens du site" data-i18n-aria="foot.nav.aria">
+      <h4 data-i18n="foot.nav">Navigation</h4>
+      <ul>
+        <li><a href="#accueil" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="#a-propos" data-i18n="nav.about">À propos</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#formations" data-i18n="nav.courses">Formations</a></li>
+        <li><a href="#pourquoi" data-i18n="nav.why">Pourquoi nous</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h4 data-i18n="foot.svc">Services</h4>
+      <ul>
+        <li><a href="#services" data-i18n="foot.s1">Permis B — Voiture</a></li>
+        <li><a href="#services" data-i18n="foot.s2">Permis A — Moto</a></li>
+        <li><a href="#services" data-i18n="foot.s3">Permis A1 — Moto</a></li>
+        <li><a href="#services" data-i18n="foot.s6">Permis Camion</a></li>
+        <li><a href="#services" data-i18n="foot.s4">Cours de recyclage</a></li>
+        <li><a href="#services" data-i18n="foot.s5">Conduite accompagnée</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="foot.contact">Contact</h4>
+      <ul class="footer-contact">
+        <li><svg class="icon"><use href="#i-pin"/></svg><span data-address-text>Quartier Gauthier, Rue Taha Hussein, 2ème étage, Appartement 4, Casablanca, Maroc</span></li>
+        <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+212615409406" data-tel><span data-phone-text>06 15 40 94 06</span></a></li>
+        <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:autoibrahim23@gmail.com" data-mail><span data-email-text>autoibrahim23@gmail.com</span></a></li>
+        <li><svg class="icon"><use href="#i-whatsapp"/></svg><a href="https://wa.me/212615409406" data-wa target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p data-i18n="foot.copy">© <span id="year">2026</span> Auto École Raki Brahim. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<!-- Bouton WhatsApp flottant -->
+<a class="wa-float" href="https://wa.me/212615409406" data-wa target="_blank" rel="noopener" aria-label="Contacter Auto École Raki Brahim sur WhatsApp" data-i18n-aria="wa.float.aria">
+  <svg class="icon"><use href="#i-whatsapp"/></svg>
+</a>
+
+</body>
+</html>
