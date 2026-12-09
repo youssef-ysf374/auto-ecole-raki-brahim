@@ -20,7 +20,7 @@ const CONFIG = {
   phoneDisplay: "06 15 40 94 06",          // texte affiché
   phoneIntl: "+212615409406",              // lien tel:
   whatsappNumber: "212615409406",          // format international, sans + ni espaces
-  email: "autoibrahim23@gmail.com",
+  email: "rakisaid95@gmail.com",
   address: {
     fr: "Quartier Gauthier, Rue Taha Hussein, 2ème étage, Appartement 4, Casablanca, Maroc",
     ar: "حي غوتييه، زنقة طه حسين، الطابق الثاني، الشقة 4، الدار البيضاء، المغرب"
